@@ -1,0 +1,938 @@
+{
+  "schemaVersion": "1.0.1",
+  "name": "Fray Skirmish",
+  "revision": "1.0.0",
+  "game": "Fray",
+  "genre": "generic",
+  "publisher": "Mishmash Games",
+  "url": "https://mishmashgames.com",
+  "notes": "This rulebook is provided for the purposes of testing Rosterizer and is not intended for distribution.",
+  "rulebook": {
+    "assetCatalog": {
+      "Ability§Agile": {
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "This figure can jump any number of times during its advance, always succeeds rolls to jump, and takes no damage from falling off an elevated location.",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "text": "This figure can disengage from combat without provoking attacks, and attacks made against it ignore the Size Benefit combat advantage modifier.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 3
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Alert": {
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "Figures that are Concealed as a result of other figures or Stealth count as being in Cover to this figure (terrain and deployment zones can still conceal).",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "text": "Attacks made against this figure ignore the Ambush combat advantage modifier.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 2
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Blast": {
+        "text": "When this figure critically strikes a target with an attack outside of Melee Range (1″), daze all figures within Close Range (2″) of the target that could have been hit by the attack.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Burst": {
+        "text": "When this figure is dispatched due to damage (not from Morale tests or any other reason), it makes an immediate free attack, targeting any figure(s) within Close Range (2″) with its Attack value. This attack can be split as normal among various targets and may not use the Precision combat modifier.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Cargo": {
+        "text": "While embarked (see Carrier), this figure can’t attack. When embarked or thrown, this figure counts as half its base width in size. This figure may not have the Carrier talent.",
+        "stats": {
+          "Points": {
+            "value": 1,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Climb": {
+        "text": "This figure doesn’t have to roll to climb, can climb any height, treats terrain that it climbs as open terrain, and can stop its advance on impassable terrain other than water.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Hover": {
+        "text": "This figure ignores difficult terrain and non-elevated impassible terrain during its advance.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Swarm": {
+        "text": "This figure ignores any extra effects of critical strikes (but does take any extra damage). It is immune to Disable effects, and never needs to test Morale. Don’t count friendly swarm figures when adding dice to group morale tests, but do use their level when subtracting dice, if appropriate.",
+        "stats": {
+          "Points": {
+            "value": 6,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Swift": {
+        "text": "This figure does not become disabled as a result of sprinting.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Burrow": {
+        "text": "A burrowed figure cannot be concealed from figures in combat with (adjacent to) it.",
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "This figure can self-conceal or reveal as its advance action and can advance as though in difficult terrain while burrowed. It cannot attack while burrowed.",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 7
+                }
+              },
+              "2": {
+                "text": "This figure can conceal or reveal as part of its advance, and can make attacks at Melee Range (1″) while burrowed.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 11
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Charge": {
+        "text": "If this figure advanced farther than Skirmish distance (2″) prior to its attack, it may use the Precision combat modifier against targets at Melee Range.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Flying": {
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "This figure ignores impassible terrain during its advance and can end its advance on impassible terrain. Until after it activates: this figure is never considered to be closer than Close Range to other non-flying figures; and other non-flying figures at similar elevations treat this figure as Elevated.",
+                "order": 0,
+                "tracking": {
+                  "Points": 8
+                }
+              },
+              "2": {
+                "text": "This figure is never considered to be closer than Short Range to other non-flying figures. Other non-flying figures treat this figure as though it were Elevated. This figure treats all non-flying figures as though they were not Elevated. This figure may end its advance with its base overlapping other figures, is never concealed by terrain, and never counts as cover.",
+                "order": 1,
+                "tracking": {
+                  "Points": 15
+                }
+              }
+            },
+            "value": "1",
+            "dynamic": true,
+            "tracked": false,
+            "statType": "rank",
+            "visibility": "normal"
+          }
+        }
+      },
+      "Ability§Frenzy": {
+        "text": "All of this figure’s attacks at Melee Range may use the Precision combat modifier. Whenever all of this figure’s attacks miss during an activation, it takes 1 damage.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Heroic": {
+        "text": "This figure uses its starting Level value for all purposes (morale, initiative, climb, etc.).",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Launch": {
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "This figure can use its activation to throw friendly figures without having to attack the figure (see Throw). This figure’s throws can move figures up to area effect distance (4″) instead of the usual Skirmish distance (2″).",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "2": {
+                "text": "This figure’s throws can move figures up to its Attack Range distance and can throw over obstacles.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 4
+                }
+              },
+              "3": {
+                "text": "This figure can throw figures its size or smaller.",
+                "order": 3,
+                "format": "III",
+                "tracking": {
+                  "Points": 6
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Mighty": {
+        "text": "When this figure critically strikes a target at Melee Range (1″), daze all other figures within Melee Range of this figure that could have been hit by this figure’s attack roll.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Minion": {
+        "text": "If this figure is within area effect distance (4″) of a figure with Commander, it may use the commander’s Level when testing Morale. When it flees, it may flee toward a commander if the commander is closer than the nearest edge of the battlefield.",
+        "stats": {
+          "Points": {
+            "value": 1,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Savage": {
+        "text": "This figure’s critical strikes at Melee Range (1″) cause combined morale tests, instead of individual morale tests. This figure must always attack the nearest enemy figure it can reach in a turn.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Sentry": {
+        "text": "This figure’s guard attacks can be a combined attack, can use the Precision combat modifier, and can activate at any time during a target’s advance (or not at all), instead of immediately.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Strafe": {
+        "text": "If this figure targets a defender with an attack, that defender does not count as cover or concealment for other figures during this activation phase.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Aquatic": {
+        "text": "This figure treats deep water as open terrain that provides concealment; shallow water as difficult terrain that provides cover; and all other terrain as impassible."
+      },
+      "Ability§Barrage": {
+        "text": "This figure’s attacks ignore the Scatter combat modifier.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Bombard": {
+        "text": "This figure’s attacks ignore cover and cannot target figures at Short Range (6″) or closer.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Carrier": {
+        "text": "This figure can carry other figures. Up to 2 figures of half this figure’s base width can be carried at a time. A slot can be exchanged for 2 smaller slots indefinitely (e.g. it can carry 4 figures with base width of ¼ of its own). Other adjacent friendly or neutral figures can embark or disembark as part of their advance or deployment, as difficult terrain (place disembarked figures as close as possible to the carrier). If this figure is dispatched due to damage, embarked figures roll Level to avoid 1 environment damage and are placed adjacent by the player that dispatched the carrier. If this figure is dispatched for any other reason, the embarked figures are also dispatched.\n\nEmbarked figures may attack as a single combined activation but not individually.",
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "Embarked figures have cover.",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "2": {
+                "text": "Embarked figures have terrain concealment.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 5
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Corrupt": {
+        "text": "This figure cannot attack figures with Corrupt if there is another target it could attack this turn. If this figure would be dispatched, instead it stays at Level 0, becomes Confused (see Conditions), and is dispatched immediately after its next activation or if it loses Confused. If this figure’s attack critically strikes another figure at Melee Range, that figure gains Corrupt before damage is applied.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Stealth": {
+        "text": "If a figure that would gain concealment from Stealth activates, it only gains Cover (instead of concealment) from Stealth until the start of its next activation. Figures are never concealed from enemies they’re in combat with.",
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "Cover from terrain grants this figure Concealment until after its activation.",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "2": {
+                "text": "This figure is Concealed whenever it’s in base contact with (not just behind) cover-providing terrain until after its activation.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 4
+                }
+              },
+              "3": {
+                "text": "This figure is always Concealed until after its activation.",
+                "order": 3,
+                "format": "III",
+                "tracking": {
+                  "Points": 7
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Support": {
+        "text": "This figure adds 2 to its Level for purposes of providing aid.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Terrain": {
+        "text": "This figure is considered part of the terrain. It can grant cover and terrain concealment, and remains on the battlefield when it’s destroyed. Friendly and neutral figures may advance through this figure as normal until it is destroyed. This figure may not be placed on top of another figure with Terrain.",
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "This figure’s advancement speed is Immobile (no advance).",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "text": "This figure’s advancement speed is Slow (4″).",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 4
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Trample": {
+        "text": "This figure may advance freely through other figures of similar size (instead of the usual ½ base width). If it has not already attacked after it has completed its advance, its attack for the turn may target any figure(s) it moved through during its advance, ignores cover, and treats all of the figures it advanced through as being in Melee Range. It still provokes attacks from figures it advances through as normal; resolve as a group attack after this figure has finished its advance.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Vehicle": {
+        "text": "This figure receives a +1 combat modifier to all its attacks and it may advance a second time during its turn. It also must pay attention to its facing and is less maneuverable than other figures.\n\nThis figure must end its advance in a location somewhere in a 90° arc in front of where it began its advance (the movement template can be used to measure 90° on an open table) and may turn and attack no farther than the ranks below specify. If a vehicle would leave the battlefield as part of its activation advance, it stops at the edge, may turn any amount, and becomes disabled.",
+        "stats": {
+          "Rank": {
+            "ranks": {
+              "1": {
+                "text": "Can turn up to 90° after its main advance (on a grid, the spaces it occupies must be obvious). Can only attack targets in a 90° arc in front of it. If this figure has Flying II, its minimum advance is Slow (4″).",
+                "order": 1,
+                "format": "I",
+                "tracking": {
+                  "Points": 4
+                }
+              },
+              "2": {
+                "text": "Can turn up to 90° after its secondary advance.",
+                "order": 2,
+                "format": "II",
+                "tracking": {
+                  "Points": 9
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        }
+      },
+      "Ability§Adapable": {
+        "text": "When this figure dispatches another figure, it gains Focus.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Distract": {
+        "text": "Enemy figures within Melee Range (1″) of this figure count as Disabled (see Conditions).",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Dominate": {
+        "text": "When this figure’s attack critically strikes another figure, the target becomes Confused (see Conditions). Confused figures may not attack this figure.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Marksman": {
+        "text": "This figure’s attacks’ Precision combat modifier adds 2 Combat Advantage instead of 1 against targets at Short Range (6″) or farther.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Commander": {
+        "text": "When this figure leads a combined advance, figures can be placed within Skirmish distance (2″) in front of it after its advance. This figure has +1 Level when rolling initiative. Allied figures within area effect distance (4″) of this figure get +1 level when testing Morale.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Dauntless": {
+        "text": "This figure is immune to Focus and Confusion effects and the Terrifying talent, and never needs to test Morale. Don’t count friendly Dauntless figures when adding dice to group morale tests, but do use their level when subtracting dice, if appropriate.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Inspiring": {
+        "text": "Whenever this figure critically strikes a target, it may grant Focus to all allied figures within area effect distance (4″).",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Knockback": {
+        "text": "This figure’s attacks can throw figures they strike from any range. If a knockback attack throws a target figure from Close Range (2″) or farther, the target figure cannot be thrown toward this figure.",
+        "stats": {
+          "Points": {
+            "value": 4,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Retaliate": {
+        "text": "If an attacker hits this figure from within Close Range (2″), this figure makes an immediate free attack against the attacker with dice equal to its Level.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Amphibious": {
+        "text": "This figure treats shallow water as open terrain that provides cover; and deep water as difficult terrain that provides concealment.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Invigorate": {
+        "text": "Once per turn, when this figure critically strikes another figure at Melee Range (1″), it may self-heal one point of damage.",
+        "stats": {
+          "Points": {
+            "value": 6,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Non-lethal": {
+        "text": "This figure’s attacks never use more than one die result for purposes of determining action success. All successful strikes made by this figure are considered critical strikes for determining effects from talents.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Resistance": {
+        "text": "Attacks made against this figure by enemies without Energy Attack receive a -1 combat modifier (this is a subtraction of an attack die, not a combat advantage reduction).",
+        "stats": {
+          "Points": {
+            "value": 7,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Terrifying": {
+        "text": "Enemy and neutral figures with Level lower than this figure’s may not advance into combat with (adjacent to) this figure. When this figure strikes an enemy figure with an attack at Melee Range, that figure must test Morale.",
+        "stats": {
+          "Points": {
+            "value": 5,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Opportunist": {
+        "text": "When this figure attacks an enemy figure that has been damaged or has a negative condition, its attacks may use the Flanked combat modifier.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Energy Attack": {
+        "text": "This figure’s attacks ignore cover from elevation and the Distant combat modifier.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Combat Mastery": {
+        "text": "This figure’s attacks’ Precision combat modifier adds 2 Combat Advantage instead of 1 against targets at Close Range (2″) or nearer.",
+        "stats": {
+          "Points": {
+            "value": 2,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Crippling Blow": {
+        "text": "When this figure’s attack critically strikes a target, that figure becomes Disabled (see Conditions).",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      },
+      "Ability§Forward Deploy": {
+        "text": "This figure can deploy up to its advancement Speed distance away from its deployment zone’s edge. This counts as being outside deployment zone for purposes of first-turn concealment.",
+        "stats": {
+          "Points": {
+            "value": 3,
+            "statType": "numeric"
+          }
+        }
+      }
+    },
+    "assetTaxonomy": {
+      "Figure": {
+        "stats": {
+          "Level": {
+            "group": "Core",
+            "icons": [
+              "medal"
+            ],
+            "label": "Level",
+            "ranks": {
+              "1": {
+                "order": 0,
+                "number": 1,
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "order": 1,
+                "number": 2,
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "3": {
+                "order": 2,
+                "number": 3,
+                "tracking": {
+                  "Points": 5
+                }
+              },
+              "4": {
+                "order": 3,
+                "number": 4,
+                "tracking": {
+                  "Points": 12
+                }
+              },
+              "5": {
+                "order": 4,
+                "number": 5,
+                "tracking": {
+                  "Points": 25
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank",
+            "statOrder": 0
+          },
+          "Range": {
+            "icons": [
+              "pocket-bow"
+            ],
+            "ranks": {
+              "1": {
+                "order": 0,
+                "format": "{v}″",
+                "number": 1,
+                "tracking": {
+                  "Points": 0
+                }
+              },
+              "2": {
+                "order": 1,
+                "format": "{v}″",
+                "number": 2,
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "6": {
+                "order": 2,
+                "format": "{v}″",
+                "number": 6,
+                "tracking": {
+                  "Points": 4
+                }
+              },
+              "12": {
+                "order": 3,
+                "format": "{v}″",
+                "number": 12,
+                "tracking": {
+                  "Points": 8
+                }
+              },
+              "99": {
+                "order": 4,
+                "format": "∞″",
+                "number": 99,
+                "tracking": {
+                  "Points": 12
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          },
+          "Attack": {
+            "group": "Core",
+            "icons": [
+              "axe-sword"
+            ],
+            "ranks": {
+              "1": {
+                "order": 0,
+                "number": 1,
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "order": 1,
+                "number": 2,
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "3": {
+                "order": 2,
+                "number": 3,
+                "tracking": {
+                  "Points": 3
+                }
+              },
+              "4": {
+                "order": 3,
+                "number": 4,
+                "tracking": {
+                  "Points": 6
+                }
+              },
+              "5": {
+                "order": 4,
+                "number": 5,
+                "tracking": {
+                  "Points": 12
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          },
+          "Points": {
+            "group": "Costs",
+            "value": 0,
+            "tracked": true,
+            "statType": "numeric",
+            "groupOrder": -1
+          },
+          "Advance": {
+            "icons": [
+              "wingfoot"
+            ],
+            "ranks": {
+              "0": {
+                "order": 0,
+                "format": "Immobile",
+                "number": 0
+              },
+              "2": {
+                "order": 1,
+                "format": "{v}″",
+                "number": 2
+              },
+              "4": {
+                "order": 2,
+                "format": "{v}″",
+                "number": 4
+              },
+              "6": {
+                "order": 3,
+                "format": "{v}″",
+                "number": 6
+              },
+              "8": {
+                "order": 4,
+                "format": "{v}″",
+                "number": 8,
+                "tracking": {
+                  "Points": 5
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          },
+          "Defense": {
+            "group": "Core",
+            "icons": [
+              "rosa-shield"
+            ],
+            "ranks": {
+              "1": {
+                "order": 0,
+                "number": 1,
+                "tracking": {
+                  "Points": 1
+                }
+              },
+              "2": {
+                "order": 1,
+                "number": 2,
+                "tracking": {
+                  "Points": 2
+                }
+              },
+              "3": {
+                "order": 2,
+                "number": 3,
+                "tracking": {
+                  "Points": 5
+                }
+              },
+              "4": {
+                "order": 3,
+                "number": 4,
+                "tracking": {
+                  "Points": 12
+                }
+              },
+              "5": {
+                "order": 4,
+                "number": 5,
+                "tracking": {
+                  "Points": 25
+                }
+              }
+            },
+            "dynamic": true,
+            "statType": "rank"
+          }
+        },
+        "allowed": {
+          "items": [],
+          "classifications": [
+            "Ability"
+          ]
+        },
+        "aspects": {
+          "Type": "game piece",
+          "Rename": true,
+          "Describe": true
+        },
+        "keywords": {
+          "Tags": [],
+          "Keywords": []
+        },
+        "disallowed": {
+          "items": [],
+          "classifications": []
+        },
+        "constraints": {
+          "all": [],
+          "any": [],
+          "not": [],
+          "none": []
+        }
+      },
+      "Roster": {
+        "stats": {
+          "Figure": {
+            "label": "Figures",
+            "tracked": true
+          },
+          "Points": {
+            "max": 200,
+            "group": "Costs",
+            "label": "Points",
+            "value": 0,
+            "tracked": true,
+            "statType": "numeric",
+            "statOrder": 0,
+            "groupOrder": -1
+          }
+        },
+        "allowed": {
+          "items": [],
+          "classifications": [
+            "Figure"
+          ]
+        },
+        "keywords": {
+          "Tags": [],
+          "Keywords": []
+        },
+        "disallowed": {
+          "items": [],
+          "classifications": []
+        },
+        "constraints": {
+          "all": [],
+          "any": [],
+          "not": [],
+          "none": []
+        }
+      },
+      "Ability": {
+        "stats": {
+          "Points": {
+            "group": "Costs",
+            "value": 0,
+            "tracked": true,
+            "statType": "numeric",
+            "groupOrder": -1
+          }
+        },
+        "aspects": {
+          "Unique": true,
+          "Lock Qty": true
+        }
+      }
+    }
+  }
+}
